@@ -1,0 +1,28 @@
+club_id,response_key,question_label
+operation_smile,why_join,Why do you want to join Operation Smile?
+school_show,why_join,Why do you want to join the School Show?
+spark_club,name,Name
+spark_club,year_group,Year group
+spark_club,old_new_member,Old member / new member
+spark_club,why_join,Why do you want to join SPARK club / your expectations of the club
+spark_club,field_of_interests,Field of interests (sports arts media science pr etc.)
+interact_club,name,Name
+interact_club,year,Year
+interact_club,why_join,Why do they want to join the Interact Club
+interact_club,which_roles,Which roles (e.g. Finance events social media) would they like to be a part of?
+eco_committee,name,Name
+eco_committee,year_group,Year group
+eco_committee,why_join,Why do they want to join the eco committee
+eco_committee,how_will_joining_affect_you,How will joining this club affect them as an individual?
+duke_of_edinburgh,award_level,Which Award level are you applying for (Bronze / Silver / Gold)?
+duke_of_edinburgh,date_of_birth,Date of birth (to confirm age eligibility)
+duke_of_edinburgh,why_join,Why do you want to join the DofE International Award?
+duke_of_edinburgh,previous_dofe,Have you previously completed any level of the DofE Award? (If yes please specify)
+duke_of_edinburgh,willing_to_commit,Are you willing to commit time weekly to Volunteering Physical and Skills sections?
+duke_of_edinburgh,medical_conditions,Do you have any medical conditions or considerations we should be aware of?
+unicef_ambassador,name,Name
+unicef_ambassador,year_group,Year Group
+unicef_ambassador,house,House
+unicef_ambassador,which_group,Which group they want to join within UNICEF (Event team and Graphics design team)
+tedx,describe_talk_learned,Choose one TEDx Amnuay Silpa School Youth talk to watch and describe what you learned from the talk
+tedx,interests_passions_abilities,Interests passions and abilities
